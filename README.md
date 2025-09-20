@@ -1,7 +1,10 @@
 
 Screen Record Link: https://drive.google.com/file/d/1poHUPFy4FvibNuhfM7Xm-Y0M9H038AjE/view?usp=sharing
+
 Name : Loshani Ramsha
+
 Student Registration Number:2301671003
+
 Email: loshanikottagoda@gmail.com
 
 # Cloud Enabled Deployment In Action with AWS
